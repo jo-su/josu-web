@@ -11,7 +11,7 @@ const Header = () => {
       <h2>{t('position')}</h2>
       <br/>
       <h3>
-        <span style={{color: "#d87272"}}>
+        <span style={{color: "#c83636"}}>
           {t('now')+": "}  
         </span>
         <span style={{opacity: 0.8}}>

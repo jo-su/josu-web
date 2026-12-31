@@ -14,6 +14,8 @@ import story5 from '../../../public/images/story/senegal.webp';
 import story6 from '../../../public/images/story/cooking.webp';
 import story7 from '../../../public/images/story/palmtree.webp';
 
+export const storyImages = [story1, story2, story3, story4, story5, story6, story7];
+
 const ProfileStory: FC<IProfileStoryProps> = ({close}) => {
 
   const t = useTranslations('story');
@@ -337,8 +339,11 @@ const ProfileStory: FC<IProfileStoryProps> = ({close}) => {
           setCurrentId(currentId => currentId + 1);
         }}
         onAllStoriesEnd={(s:any, st:any) => {
-          setCurrentId(currentId => 0);
-          close();
+          // Called by the library during its render, so defer the state updates
+          queueMicrotask(() => {
+            setCurrentId(0);
+            close();
+          });
         }}
         onStoryStart={() => {
           setCurrentId(currentId => (currentId + 1) - 1);
