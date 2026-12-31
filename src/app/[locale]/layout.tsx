@@ -1,10 +1,23 @@
+import type {Metadata, Viewport} from 'next';
 import {NextIntlClientProvider} from 'next-intl';
 import {getMessages} from 'next-intl/server';
-import Head from 'next/head';
 import './global.css'
 import PHProvider from '../../lib/posthog';
 import PostHogPageView from '../../lib/PostHogPageView';
 import { Analytics } from "@vercel/analytics/react"
+
+export const metadata: Metadata = {
+  title: 'Josu Garralda',
+  description: 'Josu Garralda | Computer Engineer.',
+  icons: {
+    icon: '/favicon/favicon-96x96.png'
+  }
+};
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1
+};
  
 export default async function LocaleLayout({
   children,
@@ -22,12 +35,6 @@ export default async function LocaleLayout({
     <html lang={locale}>
         <PHProvider>
             <NextIntlClientProvider messages={messages}>
-                <Head>
-                    <title>Josu Garralda</title>
-                    <link rel="icon" href="favicon/favicon-96x96.png" />
-                    <meta name="viewport" content="width=device-width, initial-scale=1"></meta>
-                    <meta name="description" content="Josu Garralda | Computer Engineer."></meta>
-                </Head>
                 <body>
                     <div id="app">
                         <PostHogPageView />
