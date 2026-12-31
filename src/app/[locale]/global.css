@@ -49,7 +49,7 @@ body {
 
 h1,h2,h3,h4{
   margin: 0;
-  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+  font-family: var(--font-serif), Georgia, serif;
 }
 
 h1{

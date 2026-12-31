@@ -14,9 +14,10 @@
 }
 
 .spinning_msg text{ 
+  font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
   font-size: 55px;
   text-transform: uppercase;
-  letter-spacing: 18px;
+  letter-spacing: 20px;
   fill: var(--highlight);
 }
 
