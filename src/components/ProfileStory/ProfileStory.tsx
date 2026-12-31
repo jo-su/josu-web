@@ -339,8 +339,11 @@ const ProfileStory: FC<IProfileStoryProps> = ({close}) => {
           setCurrentId(currentId => currentId + 1);
         }}
         onAllStoriesEnd={(s:any, st:any) => {
-          setCurrentId(currentId => 0);
-          close();
+          // Called by the library during its render, so defer the state updates
+          queueMicrotask(() => {
+            setCurrentId(0);
+            close();
+          });
         }}
         onStoryStart={() => {
           setCurrentId(currentId => (currentId + 1) - 1);
