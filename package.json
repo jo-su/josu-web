@@ -11,8 +11,8 @@
     "deploy": "next deploy"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^6.0.2",
-    "@fontsource-variable/syne": "^6.0.1",
+    "@fontsource-variable/instrument-sans": "^6.0.1",
+    "@fontsource/instrument-serif": "^6.0.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",

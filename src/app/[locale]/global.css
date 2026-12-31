@@ -1,6 +1,6 @@
 :root {
-  --font-inter: "Inter Variable";
-  --font-syne: "Syne Variable";
+  --font-sans: "Instrument Sans Variable";
+  --font-serif: "Instrument Serif";
 
   --text: #232B32;
   --highlight: #293abc;
@@ -42,14 +42,14 @@ html,
 body {
   padding: 0;
   margin: 0;
-  font-family: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
   background-color: var(--background);
   overflow-x: hidden;
 }
 
 h1,h2,h3,h4{
   margin: 0;
-  font-family: var(--font-syne), Arial, sans-serif;
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
 }
 
 h1{
@@ -57,12 +57,12 @@ h1{
 }
 
 p{
-  font-family: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
   line-height: 1.5;
 }
 
 small{
-  font-family: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
 }
 
 * {
