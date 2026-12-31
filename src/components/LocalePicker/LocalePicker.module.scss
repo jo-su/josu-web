@@ -14,7 +14,7 @@
 .container a{
   border: 0;
   cursor: pointer;
-  font-family: "Syne", sans-serif;
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
   font-size: 15px;
   border-radius: 20px;
   color:var(--text);

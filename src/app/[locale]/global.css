@@ -1,7 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Syne:wght@500;600;700;800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap');
-
 :root {
+  --font-sans: "Instrument Sans Variable";
+  --font-serif: "Instrument Serif";
+
   --text: #232B32;
   --highlight: #293abc;
   --background: #f5f5f5;
@@ -42,14 +42,14 @@ html,
 body {
   padding: 0;
   margin: 0;
-  font-family: 'Instrument Sans', Helvetica Neue, sans-serif;
+  font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
   background-color: var(--background);
   overflow-x: hidden;
 }
 
 h1,h2,h3,h4{
   margin: 0;
-  font-family: 'Instrument Serif';
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
 }
 
 h1{
@@ -57,12 +57,12 @@ h1{
 }
 
 p{
-  font-family: 'Instrument Sans';
+  font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
   line-height: 1.5;
 }
 
 small{
-  font-family: 'Instrument Sans';
+  font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
 }
 
 * {

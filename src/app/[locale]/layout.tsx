@@ -5,6 +5,8 @@ import './global.css'
 import PHProvider from '../../lib/posthog';
 import PostHogPageView from '../../lib/PostHogPageView';
 import { Analytics } from "@vercel/analytics/react"
+import '@fontsource-variable/instrument-sans';
+import '@fontsource/instrument-serif';
 
 export const metadata: Metadata = {
   title: 'Josu Garralda',

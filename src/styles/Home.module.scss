@@ -4,7 +4,7 @@
   max-width: 100%;
   display: grid;
   place-items: center;
-  font: 100% "Syne";
+  font: 100% var(--font-serif), Georgia, "Times New Roman", serif;
   transition: background var(--transition-time);
   color: var(--text);
 }
