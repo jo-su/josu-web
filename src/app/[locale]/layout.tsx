@@ -5,6 +5,8 @@ import './global.css'
 import PHProvider from '../../lib/posthog';
 import PostHogPageView from '../../lib/PostHogPageView';
 import { Analytics } from "@vercel/analytics/react"
+import '@fontsource-variable/inter';
+import '@fontsource-variable/syne';
  
 export default async function LocaleLayout({
   children,
