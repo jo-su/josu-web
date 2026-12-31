@@ -29,9 +29,11 @@ export default async function LocaleLayout({
                     <meta name="description" content="Josu Garralda | Computer Engineer."></meta>
                 </Head>
                 <body>
-                    <PostHogPageView /> 
-                    {children}
-                    <Analytics />
+                    <div id="app">
+                        <PostHogPageView />
+                        {children}
+                        <Analytics />
+                    </div>
                 </body>
             </NextIntlClientProvider>
         </PHProvider>

@@ -1,7 +1,7 @@
 'use client'
 
 import styles from './Profile.module.scss'
-import React,{useState} from 'react';
+import React,{useEffect, useState} from 'react';
 import Modal from 'react-modal';
 import ProfileStory from '../ProfileStory/ProfileStory';
 import { useTranslations } from 'next-intl';
@@ -31,8 +31,6 @@ const modalStyle = {
   }
 };
 
-//Modal.setAppElement('#__next');
-
 const Profile = () => {
 
   const t = useTranslations('common');
@@ -40,6 +38,10 @@ const Profile = () => {
   const [modalIsOpen, setModalIsOpen] = useState(false);
 
   const posthog = usePostHog();
+
+  useEffect(() => {
+    Modal.setAppElement('#app');
+  }, []);
 
   function openModal() {
     setModalIsOpen(true);
