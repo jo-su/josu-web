@@ -7,6 +7,7 @@ import ProfileStory from '../ProfileStory/ProfileStory';
 import { useTranslations } from 'next-intl';
 import { usePostHog } from 'posthog-js/react';
 import Image from "next/image";
+import { storyImages } from '../ProfileStory/ProfileStory';
 
 import profileImage from '../../../public/images/vicom-profilepic.webp';
 
@@ -36,6 +37,7 @@ const Profile = () => {
   const t = useTranslations('common');
 
   const [modalIsOpen, setModalIsOpen] = useState(false);
+  const [shouldPreloadStories, setShouldPreloadStories] = useState(false);
 
   const posthog = usePostHog();
 
@@ -70,9 +72,17 @@ const Profile = () => {
               </textPath>
             </text>
           </svg>
-          <div className={styles.gradient} onClick={openModal}>
+          <div className={styles.gradient} onMouseEnter={() => setShouldPreloadStories(true)} onClick={openModal}>
             <Image className={styles.pic} src={profileImage} alt={'Josu Garralda - '+t('profileCircleText')} priority={true} placeholder={'blur'}/>
           </div>
+
+        {shouldPreloadStories && (
+          <div className={styles.storyImagePreloader} aria-hidden="true">
+            {storyImages.map((image) => (
+              <Image key={image.src} className={styles.storyImage} src={image} alt="" loading="eager" />
+            ))}
+          </div>
+        )}
 
         <Modal
           isOpen={modalIsOpen}

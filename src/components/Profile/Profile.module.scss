@@ -61,3 +61,12 @@
   top: -3rem;
   left: 3rem;
 }
+
+.storyImagePreloader{
+  position: fixed;
+  top: -10000px;
+  width: calc(80vh * 0.5625);
+  height: 80vh;
+  overflow: hidden;
+  visibility: hidden;
+}
